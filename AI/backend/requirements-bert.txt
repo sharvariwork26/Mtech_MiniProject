@@ -1,0 +1,4 @@
+# Install this only in Python 3.11 or 3.12.
+-r requirements.txt
+torch
+transformers

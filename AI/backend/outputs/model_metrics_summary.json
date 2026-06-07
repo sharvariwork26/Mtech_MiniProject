@@ -1,0 +1,9 @@
+[
+  {
+    "model": "TF-IDF + Logistic Regression",
+    "accuracy": 0.939,
+    "precision_abusive": 0.9548022598870056,
+    "recall_abusive": 0.41728395061728396,
+    "f1_abusive": 0.5807560137457045
+  }
+]

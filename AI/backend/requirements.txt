@@ -1,0 +1,7 @@
+Flask
+flask-cors
+scikit-learn
+pandas
+joblib
+matplotlib
+openpyxl

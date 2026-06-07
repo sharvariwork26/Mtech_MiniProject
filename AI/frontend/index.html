@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abusive Word Detection</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app-shell">
+        <section class="card">
+            <p class="eyebrow">NLP Safety Demo</p>
+            <h1>Abusive Word Detection</h1>
+            <p class="intro">Enter one sentence and compare TF-IDF + Logistic Regression with Transformer / BERT, including confidence, detected words, and model output.</p>
+
+            <label for="inputText">Input Text</label>
+            <textarea id="inputText" placeholder="Type a message here...">What's up my crazy brother</textarea>
+
+            <button id="analyzeButton">Analyze Text</button>
+
+            <section class="result-panel">
+                <h2>Confidence Comparison</h2>
+                <div class="chart" aria-label="Confidence comparison chart">
+                    <div class="bar-wrap">
+                        <div id="tfidfBar" class="bar tfidf-bar" style="height: 0%;">
+                            <span id="tfidfAccuracy">0%</span>
+                        </div>
+                        <p>TF-IDF + Logistic Regression</p>
+                    </div>
+                    <div class="bar-wrap">
+                        <div id="transformerBar" class="bar transformer-bar" style="height: 0%;">
+                            <span id="transformerAccuracy">0%</span>
+                        </div>
+                        <p>BERT / Transformer</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="result-panel">
+                <h2>Model Output</h2>
+                <div id="resultsGrid" class="results-grid">
+                    <div class="highlighted-box">Waiting for input...</div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <script src="script.js?v=backend-compare-2"></script>
+</body>
+</html>
